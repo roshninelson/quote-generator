@@ -1,0 +1,27 @@
+body {
+  background: #121212;
+  color: white;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background: #1f1f1f;
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+  width: 400px;
+}
+
+#quote {
+  margin: 20px 0;
+  font-size: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  cursor: pointer;
+}
